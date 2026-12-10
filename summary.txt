@@ -1,0 +1,9 @@
+GAMEPULSE - PROJECT SUMMARY
+Game records analysed: 45
+Companies included: 3
+Most common genre: Action Adventure
+Most common main monetization type: Premium
+Games with a numeric 2025 Xbox list position: 8
+Exploratory release-year/rank correlation: 0.70
+Note: this is a selected educational sample, not an official global top-15 ranking.
+The line chart counts selected sample titles by release year; it is not a market-sales trend.
